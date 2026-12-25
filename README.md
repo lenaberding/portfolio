@@ -149,13 +149,13 @@ die bestehenden `series-*`-Einträge), damit Google sie schneller findet.
 
 ## Schriften (selbst gehostet)
 
-Die drei Schriften (Inter, Playfair Display, Cormorant Garamond) liegen als
-eigene Dateien im `fonts/`-Ordner statt über `fonts.googleapis.com` geladen zu
+Die Schrift Poppins (Stärken 300, 400, 500, 600 und 700)
+liegt als eigene Dateien im `fonts/`-Ordner statt über `fonts.googleapis.com` geladen zu
 werden. Der Vorteil: der Browser des Besuchers baut keine Verbindung zu
 Google auf, wodurch dafür auch **kein Cookie-Banner/Einwilligung nötig ist**
 (anders als bei der eingebundenen Google-Fonts-Variante).
 
-Das war's — nichts zu tun, außer die 6 `.woff2`-Dateien und die
+Das war's — nichts zu tun, außer die 9 `.woff2`-Dateien und die
 `@font-face`-Regeln ganz oben in `style.css` unangetastet zu lassen. Nur falls
 du irgendwann eine **weitere** Schriftstärke oder eine ganz neue Schriftart
 brauchst, müsste die als zusätzliche `.woff2`-Datei + `@font-face`-Regel
