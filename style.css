@@ -89,7 +89,7 @@
     -webkit-font-smoothing: antialiased;
   }
   h1,h2,h3 { font-family:'Poppins', sans-serif; font-weight:500; letter-spacing:-0.01em; }
-  .acc { font-family:'Poppins', sans-serif; font-style: italic; color: var(--gold); font-size: 1.05em; }
+  .acc { font-style: normal; color: inherit; font-size: inherit; } /* keine Hervorhebung: Akzentwörter sehen aus wie der restliche Titel */
   a { color: inherit; text-decoration: none; }
   button { font-family: inherit; cursor: pointer; background:none; border:none; color:inherit; }
   .wrap { max-width: 1160px; margin: 0 auto; padding: 0 40px; }
@@ -223,7 +223,7 @@
   /* ---------- process steps ---------- */
   .steps { display:grid; grid-template-columns: repeat(3,1fr); gap: 46px; margin-top: 32px; }
   @media (max-width:820px){ .steps{ grid-template-columns:1fr; } }
-  .step .stepnum { font-family:'Poppins', sans-serif; font-style:italic; font-size:40px; color: var(--terracotta); margin-bottom: 14px; }
+  .step .stepnum { font-family:'Poppins', sans-serif; font-weight:500; font-size:40px; color: var(--terracotta); margin-bottom: 14px; }
   .step h3 { font-size: 20px; margin-bottom: 10px; }
   .step p { font-size: 13.5px; line-height:1.75; color: var(--ink-soft); }
 
@@ -236,7 +236,7 @@
   .quote-section { text-align:center; padding: 0; }
   .quote-section > :first-child { margin-top: 0; }
   .quote-section blockquote {
-    font-family:'Poppins', sans-serif; font-style: italic; font-size: 32px; line-height:1.4;
+    font-family:'Poppins', sans-serif; font-weight:500; font-size: 32px; line-height:1.4;
     max-width: 640px; margin: 0 auto 40px;
   }
   @media (max-width:600px){ .quote-section blockquote{ font-size:24px; } }
@@ -311,7 +311,7 @@
   .masonry-item:hover .masonry-overlay,
   .masonry-item:focus-visible .masonry-overlay { opacity:1; }
   .masonry-title {
-    font-family:'Poppins', sans-serif; font-style: italic; font-size: 20px; color: var(--cream);
+    font-family:'Poppins', sans-serif; font-weight:500; font-size: 20px; color: var(--cream);
   }
   .masonry-item:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 
