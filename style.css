@@ -71,12 +71,12 @@
     --terracotta: #2B2B2D; /* Schwarz (kuroiro); Variablenname von früher beibehalten */
     --terracotta-dark: #3B3B3E;
     --terracotta-deep: #1E1E20;
-    --cream: #F6F4EC;
-    --cream-2: #EDE8D4;
+    --cream: #FAFAF8; /* Weiß */
+    --cream-2: #EFEFEC;
     --ink: #2B2B2D;
     --ink-soft: #5B5A54;
-    --gold: #E4DCAC; /* Schwefelgelb (mushikuri-iro): Akzentfarbe auf Schwarz */
-    --butter: #E4DCAC;
+    --gold: #EED98F; /* Buttergelb: nur für Buttons und Highlights */
+    --butter: #EED98F;
     --line: rgba(43,43,45,0.15);
   }
   * { box-sizing: border-box; margin:0; padding:0; }
@@ -139,7 +139,7 @@
   .overlay-links a[aria-current="page"] { color: var(--gold); }
   @media (max-width:700px){ .overlay-links a{ font-size:30px; } }
   .overlay-quick {
-    display:flex; gap: 26px; margin-top: 54px; padding-top: 28px; border-top: 1px solid rgba(246,244,236,0.25);
+    display:flex; gap: 26px; margin-top: 54px; padding-top: 28px; border-top: 1px solid rgba(250,250,248,0.25);
   }
   .overlay-quick a {
     font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold);
@@ -199,7 +199,7 @@
     aspect-ratio: 4/5; background: var(--cream-2); border-radius: 2px;
     display:flex; align-items:center; justify-content:center; color: var(--terracotta);
   }
-  .band-terracotta .imgblock, .band-deep .imgblock { background: rgba(246,244,236,0.08); color: var(--gold); }
+  .band-terracotta .imgblock, .band-deep .imgblock { background: rgba(250,250,248,0.08); color: var(--gold); }
 
   /* ---------- contact / CTA section ---------- */
   .cta-section { text-align:center; }
@@ -241,7 +241,7 @@
   }
   @media (max-width:600px){ .quote-section blockquote{ font-size:24px; } }
   .quote-image {
-    max-width: 520px; margin: 0 auto; aspect-ratio: 16/9; background: rgba(246,244,236,0.08);
+    max-width: 520px; margin: 0 auto; aspect-ratio: 16/9; background: rgba(250,250,248,0.08);
     display:flex; align-items:center; justify-content:center; color: var(--gold); border-radius: 2px;
   }
 
@@ -275,8 +275,8 @@
 
   /* ---------- faq ---------- */
   .faq-list { margin-top: 20px; }
-  .faq-item { border-top: 1px solid rgba(246,244,236,0.25); padding: 26px 0; }
-  .faq-item:last-child { border-bottom: 1px solid rgba(246,244,236,0.25); }
+  .faq-item { border-top: 1px solid rgba(250,250,248,0.25); padding: 26px 0; }
+  .faq-item:last-child { border-bottom: 1px solid rgba(250,250,248,0.25); }
   .faq-q { display:flex; justify-content:space-between; align-items:center; gap:16px; font-size:15px; font-family:'Poppins',sans-serif; color: var(--cream); cursor:pointer; list-style:none; }
   .faq-q::-webkit-details-marker { display:none; }
   .faq-q .plus { font-family:'Poppins',sans-serif; font-size: 20px; color: var(--gold); transition: transform .2s; }
@@ -360,7 +360,7 @@
   .foot-links a { color: #DAD8CF; }
   .foot-links a:hover { color: var(--cream); }
   .foot-bottom {
-    margin-top: 54px; padding-top: 24px; border-top: 1px solid rgba(246,244,236,0.2);
+    margin-top: 54px; padding-top: 24px; border-top: 1px solid rgba(250,250,248,0.2);
     display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px;
     font-size: 11px; letter-spacing:0.05em; color: #BDBBB2;
   }
@@ -483,30 +483,31 @@
 @media (max-width:600px){ .hero-cta { flex-direction:column; align-items:center; gap: 12px; margin-top: 36px; } .hero-cta-label .arrow { transform: rotate(90deg); } .hero .email-pill .email-text, .hero .email-pill .copy-btn { padding: 12px 16px; } .hero .email-pill .email-text { font-size: 13px; } }
 @media (max-width:600px){ .hero-center-mobile > div:first-child { text-align:center; } .hero-center-mobile h1, .hero-center-mobile p.lead { margin-left:auto; margin-right:auto; } }
 
-/* ---------- Buttergelb statt Dunkelbraun ----------
-   Flächen (About-Teaser, Fotoreihe/FAQ, Kontakt auf About, Footer) sind buttergelb
-   mit dunkler Schrift. Dazu taucht Buttergelb als Akzent auf Terracotta wieder auf
-   (Hero-Kursivwörter, Menü, Copy-Button-Hover, Textmarkierung). */
-.band-deep, footer { background: var(--butter); color: var(--ink); }
-.band-deep p.lead { color: var(--ink-soft); }
-.band-deep .offer-cta { color: var(--ink); border-color: var(--ink); }
-.band-deep .offer-cta:hover { background: var(--ink); color: var(--butter); }
-.faq-item { border-top-color: rgba(43,43,45,0.22); }
-.faq-item:last-child { border-bottom-color: rgba(43,43,45,0.22); }
-.faq-q { color: var(--ink); }
-.faq-q .plus { color: var(--terracotta); }
-.faq-a { color: var(--ink-soft); }
-.cta-section.on-dark .email-pill { color: var(--ink); }
-.cta-section.on-dark .copy-btn:hover { background: var(--ink); color: var(--butter); }
-.foot-col-title { color: var(--terracotta); }
-.foot-links a { color: var(--ink); }
-.foot-links a:hover { color: var(--terracotta); }
-.foot-bottom { border-top-color: rgba(43,43,45,0.2); color: var(--ink-soft); }
+/* ---------- Schwarz und Weiß, Gelb nur für Buttons und Highlights ----------
+   Flächen sind entweder schwarz (Hero, About-Teaser, FAQ, Footer) oder weiß.
+   Buttergelb (--butter) taucht nur bei Buttons, Hover, Menü-Markierung und
+   Textmarkierung auf. */
+.band-deep, footer { background: var(--terracotta); color: var(--cream); }
+.band-deep p.lead { color: #DAD8CF; }
+.band-deep .offer-cta, .band-terracotta .offer-cta { color: var(--butter); border-color: var(--butter); }
+.band-deep .offer-cta:hover, .band-terracotta .offer-cta:hover { background: var(--butter); color: var(--ink); }
+.faq-item { border-top-color: rgba(250,250,248,0.22); }
+.faq-item:last-child { border-bottom-color: rgba(250,250,248,0.22); }
+.faq-q { color: var(--cream); }
+.faq-q .plus { color: var(--butter); }
+.faq-a { color: #DAD8CF; }
+.cta-section.on-dark .email-pill { color: var(--cream); }
+.cta-section.on-dark .copy-btn:hover { background: var(--butter); color: var(--ink); }
+.cta-section.on-light .copy-btn:hover { background: var(--butter); color: var(--ink); }
+.offer-card.light .offer-cta:hover, .offer-card.light:hover .offer-cta { background: var(--butter); color: var(--ink); border-color: var(--butter); }
+.offers.editorial .offer-card:hover .offer-cta { color: var(--ink); border-color: var(--butter); }
+.foot-col-title { color: #BDBBB2; }
+.foot-links a { color: var(--cream); }
+.foot-links a:hover { color: var(--butter); }
+.foot-bottom { border-top-color: rgba(250,250,248,0.2); color: #BDBBB2; }
 .overlay { background: var(--terracotta); }
 .hero .copy-btn:hover, .band-terracotta .copy-btn:hover { background: var(--butter); color: var(--ink); border-color: var(--butter); }
 ::selection { background: var(--butter); color: var(--ink); }
-/* Auf gelben Flächen (FAQ, Footer) wäre die gelbe Markierung unsichtbar, daher dort weiß */
-.band-deep ::selection, footer ::selection { background: #fff; color: var(--ink); }
 
 /* ---------- about: collage ---------- */
 .about-story { display: flex; flex-direction: column; gap: 48px; }
@@ -514,7 +515,7 @@
 .about-collage { position: relative; width: 100%; max-width: 860px; aspect-ratio: 3.2 / 1; margin-left: -1%; }
 .clip { position: absolute; margin: 0; background: #fff; padding: 6px; box-shadow: 0 1px 2px rgba(43,43,45,0.12), 0 8px 22px rgba(43,43,45,0.14); }
 .clip img { display: block; width: 100%; height: auto; }
-.clip.tape::before { content: ""; position: absolute; top: -9px; left: 50%; width: 56px; height: 18px; transform: translateX(-50%) rotate(-4deg); background: rgba(228,220,172,0.75); box-shadow: 0 1px 2px rgba(43,43,45,0.08); }
+.clip.tape::before { content: ""; position: absolute; top: -9px; left: 50%; width: 56px; height: 18px; transform: translateX(-50%) rotate(-4deg); background: rgba(238,217,143,0.75); box-shadow: 0 1px 2px rgba(43,43,45,0.08); }
 .c1 { left: 3%;  top: 8%;  width: 21%; transform: rotate(-3deg); z-index: 2; }
 .c2 { left: 25%; top: 0;   width: 22%; transform: rotate(3deg);  z-index: 3; }
 .c3 { left: 49%; top: 6%;  width: 20%; transform: rotate(-2deg); z-index: 1; }
