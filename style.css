@@ -6,8 +6,8 @@
 */
 
 /* ---------- Schriften (selbst gehostet, kein Google-Fonts-Aufruf) ----------
-   Poppins liegt im fonts/-Ordner, in den Stärken 300 (Fließtext), 400, 500
-   (Überschriften) und 700, jeweils normal und kursiv. Weil nichts von
+   Poppins liegt im fonts/-Ordner, in den Stärken 300, 400 (Fließtext), 500,
+   600 (Überschriften) und 700, jeweils normal und kursiv. Weil nichts von
    fonts.googleapis.com/fonts.gstatic.com geladen wird, ist dafür auch kein
    Cookie-Banner nötig. Lizenz: SIL Open Font License, siehe fonts/OFL-Poppins.txt. */
   @font-face {
@@ -54,6 +54,13 @@
   }
   @font-face {
     font-family: 'Poppins';
+    src: url('fonts/poppins-600-normal.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Poppins';
     src: url('fonts/poppins-700-normal.woff2') format('woff2');
     font-weight: 700;
     font-style: normal;
@@ -74,7 +81,7 @@
     --cream: #FAFAF8; /* Weiß */
     --cream-2: #EFEFEC;
     --ink: #2B2B2D;
-    --ink-soft: #5B5A54;
+    --ink-soft: #46453F;
     --gold: #EED98F; /* Buttergelb: nur für Buttons und Highlights */
     --butter: #EED98F;
     --line: rgba(43,43,45,0.15);
@@ -483,24 +490,29 @@
 @media (max-width:600px){ .hero-cta { flex-direction:column; align-items:center; gap: 12px; margin-top: 36px; } .hero-cta-label .arrow { transform: rotate(90deg); } .hero .email-pill .email-text, .hero .email-pill .copy-btn { padding: 12px 16px; } .hero .email-pill .email-text { font-size: 13px; } }
 @media (max-width:600px){ .hero-center-mobile > div:first-child { text-align:center; } .hero-center-mobile h1, .hero-center-mobile p.lead { margin-left:auto; margin-right:auto; } }
 
-/* ---------- Schwarz und Weiß, Gelb nur für Buttons und Highlights ----------
-   Flächen sind entweder schwarz (Hero, About-Teaser, FAQ, Footer) oder weiß.
-   Buttergelb (--butter) taucht nur bei Buttons, Hover, Menü-Markierung und
-   Textmarkierung auf. */
-.band-deep, footer { background: var(--terracotta); color: var(--cream); }
-.band-deep p.lead { color: #DAD8CF; }
-.band-deep .offer-cta, .band-terracotta .offer-cta { color: var(--butter); border-color: var(--butter); }
-.band-deep .offer-cta:hover, .band-terracotta .offer-cta:hover { background: var(--butter); color: var(--ink); }
-.faq-item { border-top-color: rgba(250,250,248,0.22); }
-.faq-item:last-child { border-bottom-color: rgba(250,250,248,0.22); }
-.faq-q { color: var(--cream); }
-.faq-q .plus { color: var(--butter); }
-.faq-a { color: #DAD8CF; }
+/* ---------- Schwarz und Weiß, Gelb nur für Highlights ----------
+   Oben schwarz (Hero), dazwischen alles weiß, zum Abschluss wieder schwarz
+   (Kontakt-CTA + Footer als ein Block). Buttergelb (--butter) nur für Buttons,
+   Hover, Menü-Markierung und Textmarkierung. */
+.band-deep { background: var(--cream); color: var(--ink); }
+.band-deep p.lead { color: var(--ink-soft); }
+.band-terracotta .offer-cta { color: var(--butter); border-color: var(--butter); }
+.band-terracotta .offer-cta:hover { background: var(--butter); color: var(--ink); }
+.band-deep .offer-cta { background: var(--butter); color: var(--ink); border-color: var(--butter); }
+.band-deep .offer-cta:hover { background: var(--ink); color: var(--butter); border-color: var(--ink); }
+.faq-item { border-top-color: rgba(43,43,45,0.18); }
+.faq-item:last-child { border-bottom-color: rgba(43,43,45,0.18); }
+.faq-q { color: var(--ink); }
+.faq-q .plus { color: var(--ink); }
+.faq-a { color: var(--ink-soft); }
+.cta-section.on-dark { background: var(--terracotta); color: var(--cream); padding: 96px 0 72px; }
+.cta-section.on-dark p, .cta-section.on-dark p.lead { color: #DAD8CF; }
 .cta-section.on-dark .email-pill { color: var(--cream); }
 .cta-section.on-dark .copy-btn:hover { background: var(--butter); color: var(--ink); }
-.cta-section.on-light .copy-btn:hover { background: var(--butter); color: var(--ink); }
+@media (max-width:700px){ .cta-section.on-dark { padding: 64px 0 52px; } }
 .offer-card.light .offer-cta:hover, .offer-card.light:hover .offer-cta { background: var(--butter); color: var(--ink); border-color: var(--butter); }
 .offers.editorial .offer-card:hover .offer-cta { color: var(--ink); border-color: var(--butter); }
+footer { background: var(--terracotta); color: var(--cream); border-top: 1px solid rgba(250,250,248,0.14); }
 .foot-col-title { color: #BDBBB2; }
 .foot-links a { color: var(--cream); }
 .foot-links a:hover { color: var(--butter); }
@@ -508,6 +520,35 @@
 .overlay { background: var(--terracotta); }
 .hero .copy-btn:hover, .band-terracotta .copy-btn:hover { background: var(--butter); color: var(--ink); border-color: var(--butter); }
 ::selection { background: var(--butter); color: var(--ink); }
+
+/* ---------- Typografie: große, grafische Titel und gut lesbarer Text ---------- */
+body { font-weight: 400; }
+h1,h2,h3 { font-weight: 600; letter-spacing: -0.025em; line-height: 1.12; }
+.hero h1 { font-size: 60px; line-height: 1.05; letter-spacing: -0.035em; }
+@media (max-width:600px){ .hero h1 { font-size: 40px; } }
+.cta-section h2, .magic h2, .project-head h2 { font-size: 42px; line-height: 1.1; }
+.cta-section h2 { max-width: 720px; }
+.offer-card h3 { font-size: 32px; }
+.offers.solo .offer-card h3 { font-size: 38px; }
+.series-head h1 { font-size: 52px; }
+.step h3 { font-size: 24px; }
+.step .stepnum { font-size: 48px; font-weight: 600; }
+.quote-section blockquote { font-size: 38px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
+h2 { font-size: 42px; }
+@media (max-width:600px){
+  h2, .cta-section h2, .magic h2, .project-head h2 { font-size: 30px; }
+  .offer-card h3, .offers.solo .offer-card h3 { font-size: 26px; }
+  .series-head h1 { font-size: 34px; }
+  .quote-section blockquote { font-size: 28px; }
+}
+p.lead { font-size: 18px; line-height: 1.7; max-width: 600px; }
+.offer-card p, .offers.solo .offer-card p { font-size: 17px; line-height: 1.7; }
+.step p, .faq-a, .legal p, .legal ul, .legal ol { font-size: 16px; line-height: 1.75; }
+.faq-q { font-size: 19px; font-weight: 500; }
+.offer-cta, .email-pill .copy-btn { font-size: 12px; font-weight: 500; }
+.email-pill .email-text { font-size: 15px; }
+.foot-links { font-size: 15px; }
+@media (max-width:600px){ p.lead { font-size: 17px; } }
 
 /* ---------- about: collage ---------- */
 .about-story { display: flex; flex-direction: column; gap: 48px; }
